@@ -12,7 +12,7 @@ var userObj = {
   age: 20,
 };
 
-// console.log(userObj)
+console.log(userObj);
 
 /*
  * #2
@@ -24,7 +24,7 @@ userObj.fullName = function () {
   return this.firstName + " " + this.lastName;
 };
 
-// console.log(userObj.fullName()) // John Smith
+console.log(userObj.fullName()); // John Smith
 
 /*
  * #3
@@ -37,8 +37,8 @@ function defUpperStr(str) {
   return (str || "DEFAULT TEXT").toUpperCase();
 }
 
-// console.log(defUpperStr('My text')) // MY TEXT
-// console.log(defUpperStr())          // DEFAULT TEXT
+console.log(defUpperStr("My text")); // MY TEXT
+console.log(defUpperStr()); // DEFAULT TEXT
 
 /*
  * #4
@@ -59,9 +59,9 @@ function evenFn(n) {
   return result;
 }
 
-// console.log(evenFn(10))
-// console.log(evenFn(15))
-// console.log(evenFn(20))
+console.log(evenFn(10));
+console.log(evenFn(15));
+console.log(evenFn(20));
 
 /*
  * #5
@@ -95,12 +95,12 @@ function weekFn(n) {
   }
 }
 
-// console.log(weekFn(1))
-// console.log(weekFn(3))
-// console.log(weekFn(7))
-// console.log(weekFn(9))
-// console.log(weekFn(1.5))
-// console.log(weekFn('2'))
+console.log(weekFn(1));
+console.log(weekFn(3));
+console.log(weekFn(7));
+console.log(weekFn(9));
+console.log(weekFn(1.5));
+console.log(weekFn("2"));
 
 /*
  * #6
@@ -150,9 +150,9 @@ function oddFn(n) {
   return result;
 }
 
-// console.log(oddFn(10))
-// console.log(oddFn(15))
-// console.log(oddFn(20))
+console.log(oddFn(10));
+console.log(oddFn(15));
+console.log(oddFn(20));
 
 /*
  * #8
@@ -179,7 +179,7 @@ function cbAdd(a, b) {
   return a + b;
 }
 
-// console.log(mainFunc(2, 5, cbRandom))
-// console.log(mainFunc(2, 5, cbPow))
-// console.log(mainFunc(2, 5, cbAdd))
-// console.log(mainFunc(2, 5, 'not a func'))
+console.log(mainFunc(2, 5, cbRandom));
+console.log(mainFunc(2, 5, cbPow));
+console.log(mainFunc(2, 5, cbAdd));
+console.log(mainFunc(2, 5, "not a func"));
